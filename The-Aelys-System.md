@@ -31,7 +31,7 @@ In the early 2600s, a series of expeditions sent by private and government-backe
 
 ## Rise of Corporations
 
-Before the discovery of Aeonite, the corporations were already establishing their presence on Virell. They were initially focused on exploring the resources of the planet and its moons, but when Aeonite was uncovered, the focus quickly shifted toward securing and controlling the new resource. Solus Concord, Aeon Industries, and Voss Enterprises were all founded on Virell, but each corporation had different ambitions:
+Before the discovery of Aeonite, the corporations were already establishing their presence on Virell. They were initially focused on exploring the resources of the planet and its moons, but when Aeonite was uncovered, the focus quickly shifted toward securing and controlling the new resource. Solus Concord, Aeon Industries, and VOSS Enterprises were all founded on Virell, but each corporation had different ambitions:
 
 ### Solus Concord
 
