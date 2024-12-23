@@ -1,3 +1,7 @@
+# Emberfall
+
+Emberfall is a fork of Space Station 14, set in the Aelys system, a distant and contested region of space where corporate interests and planetary resources intersect. Players take on diverse roles aboard an orbital stronghold, navigating the challenges of station operations, corporate rivalry, and survival in space.
+
 # The Aelys System
 
 The Aelys system, located in the distant reaches of space, is the heart of a corporate struggle that shapes the galaxy's future. Once a relatively quiet system, it has become a battleground over the discovery of Aeonite, a rare material with the potential to revolutionize the world. At the core of this conflict is the planet Virell and its two moons, Tyris and Zyra, which have become vital resources in the fight for control.
