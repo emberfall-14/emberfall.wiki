@@ -1,6 +1,6 @@
 # Timeline
 
-![mermaid-timeline-emberfall](https://github.com/user-attachments/assets/d4642e8a-e5c7-44db-943b-913c49a7800b)
+![Uploading image (4).png…]()
 
 ## Early Space Age (2080-2099)
 - 2080: Development of advanced orbital capabilities marks the beginning of serious space exploration
