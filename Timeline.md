@@ -1,6 +1,7 @@
 # Timeline
 
-![Uploading image (4).png…]()
+![emberfall_timeline](https://github.com/user-attachments/assets/f77bf023-8665-4503-8ec0-824b6cbf76a1)
+
 
 ## Early Space Age (2080-2099)
 - 2080: Development of advanced orbital capabilities marks the beginning of serious space exploration
