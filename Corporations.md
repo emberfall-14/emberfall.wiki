@@ -1,4 +1,4 @@
-# Corporations
+# Major Corporations
 
 In the system of Aelys, three powerful corporations dominate the economy and politics, each with its own goals, strengths, and unique approach to the discovery and extraction of Aeonite. The battle for control over this precious resource has shaped the system's history and continues to drive technological progress, corporate rivalries, and military conflicts.
 
@@ -16,4 +16,19 @@ Aeon Industries is the most innovative of the three corporations, focusing on pu
 ## VOSS Enterprises
 
 VOSS Enterprises has a reputation for being the least politically involved of the three, preferring to focus on business deals and forging partnerships rather than direct conflict. They tend to operate in the shadows, offering their services to both Aeon Industries and Solus Concord when the price is right, and expanding their influence through financial means rather than military might.
+
+# The Syndicate
+
+The Syndicate emerged in the Aelys system as a coalition of smaller corporations and organizations united by their opposition to the overwhelming control of the major powers. Founded initially by Chimera, the alliance has grown to include various entities ranging from radical research groups to militant separatists. While each member maintains its independence and pursues its own interests, they share resources, intelligence, and support when their goals align. 
+
+## Chimera Biotech
+
+Chimera serves as the founding member and often the driving force behind The Syndicate's operations. Their focus on radical genetic modification and biological weaponry provides The Syndicate with unique capabilities in corporate warfare. Originally a legitimate biotech corporation, Chimera went underground after their research into aggressive genetic modifications was exposed, leading them to form alliances with other displaced organizations.
+
+## Obsidian Security
+
+## Eclipse Dynamic Solutions
+
+
+
 
