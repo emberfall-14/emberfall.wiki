@@ -25,10 +25,16 @@ The Syndicate emerged in the Aelys system as a coalition of smaller corporations
 
 Chimera serves as the founding member and often the driving force behind The Syndicate's operations. Their focus on radical genetic modification and biological weaponry provides The Syndicate with unique capabilities in corporate warfare. Originally a legitimate biotech corporation, Chimera went underground after their research into aggressive genetic modifications was exposed, leading them to form alliances with other displaced organizations.
 
-## Obsidian Security
+## Stormforge 
 
+Stormforge has established itself as the Syndicate's premier weapons manufacturer. They specialize in producing high-quality ballistic weapons and military equipment, with a particular focus on reliability and stopping power. Their success comes from their ability to reverse-engineer and improve upon standard corporate military hardware, often finding ways to enhance performance without sacrificing dependability. While Solus Concord maintains strict control over military-grade weapon production, Stormforge has developed extensive networks for acquiring materials and distributing their products throughout the system. Their catalog ranges from enhanced versions of standard-issue firearms to custom-designed heavy weapons
+ 
 ## Eclipse Dynamic Solutions
 
+Eclipse specializes in the rapid deployment of temporary logistics networks, establishing "shadow infrastructure" that exists just long enough to complete an operation before vanishing without a trace. Their expertise lies in creating temporary supply lines, communication networks, and transportation systems that can operate undetected within corporate-controlled space. This infrastructure often makes use of experimental FTL technology, allowing them to bypass standard shipping routes and corporate checkpoints.
 
+## Vertex Incorporated
+
+From their clinics hidden throughout Virell's urban centers, Vertex has built a pharmaceutical empire on the margins of legitimate medicine. They specialize in developing experimental treatments and enhancement drugs, often using unstable Aeonite derivatives in their formulations. Their product line ranges from combat stimulants used in Syndicate operations to experimental therapies sold to desperate patients who can't access corporate healthcare. 
 
 
